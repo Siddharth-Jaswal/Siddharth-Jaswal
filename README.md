@@ -1,13 +1,13 @@
-<p align="center">
-  <img src="assets/banner.png" width="320" />
-</p>
+
 
 <h1 align="center">
+  👋
   <img 
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Siddharth+Jaswal;CS+Undergrad+%7C+Full-Stack+Developer;ML Enthusiast;LeetCode+Grinder" 
-    alt="Typing SVG"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Siddharth+Jaswal;CS+Undergrad+%7C+Full-Stack+Dev;ML+Enthusiast;LeetCode+Grinder" 
   />
+  ⚡
 </h1>
+
 
 
 <p align="center">
@@ -65,28 +65,13 @@ Outside projects, I spend time grinding LeetCode and staying curious about how n
 <br/>
 
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img 
-    src="https://github-readme-stats.vercel.app/api?username=SiddharthJaswal&show_icons=true&theme=tokyonight"
-    height="165"
-  />
-  <img 
-    src="https://streak-stats.demolab.com?user=SiddharthJaswal&theme=tokyonight"
-    height="165"
-  />
-</p>
-
 
 ---
 
 ## 🟩 GitHub Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SiddharthJaswal&theme=react-dark&hide_border=true"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Siddharth-Jaswal&theme=react-dark&hide_border=true"/>
 </p>
 
 ---
