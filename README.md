@@ -27,15 +27,6 @@
   </table>
 </div>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/siddharth-jaswal-b4903a2b7" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/u/Siddharth_Jaswal/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-</p>
-
 ---
 
 ## 👨‍💻 About Me
