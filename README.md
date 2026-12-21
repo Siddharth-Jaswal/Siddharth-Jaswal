@@ -1,12 +1,10 @@
-
-
-<h1 align="center">
-  👋
-  <img 
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Siddharth+Jaswal;CS+Undergrad+%7C+Full-Stack+Dev;ML+Enthusiast;LeetCode+Grinder" 
-  />
-  ⚡
-</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img alt="Hy! I'm Siddharth Jaswal — Welcome to my GitHub" src="./assets/header-light.svg" width="100%" />
+  </picture>
+</p>
 
 
 
