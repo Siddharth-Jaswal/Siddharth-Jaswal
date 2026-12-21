@@ -40,41 +40,15 @@ Also, I'm way better in person — so get to know me :)
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-
-<summary><b>💻 Languages</b></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=cpp,python,javascript,typescript,r"/>
-
-
-
-<summary><b>🎨 Frontend</b></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=html,css,react,bootstrap"/>
-
-
-
-<summary><b>⚙️ Backend</b></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express"/>
-
-
-
-<summary><b>🗄️ Databases & Cloud</b></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql"/>
-<img src="https://img.shields.io/badge/MongoDB%20Atlas-00ED64?style=for-the-badge&logo=mongodb&logoColor=white"/>
-
-
-
-<summary><b>🧰 Tools & Services</b></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode"/>
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white"/>
-<br/>
-
-
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
+    <img alt="Tech Stack: C++, Python, Rust, JavaScript, TypeScript, R, HTML, CSS, React, Next.js, Tailwind, Bootstrap, Electron, Node.js, Express, FastAPI, PyTorch, MongoDB, MySQL, Redis, Docker, Git, GitHub, Postman, Cloudinary" src="./assets/tech-stack-light.svg" width="100%" />
+  </picture>
+</p>
 
 ---
 
