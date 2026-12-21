@@ -52,8 +52,10 @@ Also, I'm way better in person — so get to know me :)
 
 ---
 
-## LeetCode
+<h3 align="center">Wanna discuss algorithms? Add me on there :)</h3>
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/Siddharth_Jaswal?theme=dark&font=Karma&ext=heatmap"/>
+  <a href="https://leetcode.com/u/Siddharth_Jaswal/">
+    <img src="https://leetcard.jacoblin.cool/Siddharth_Jaswal?theme=dark&font=Karma&ext=heatmap"/>
+  </a>
 </p>
