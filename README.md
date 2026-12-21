@@ -6,7 +6,26 @@
   </picture>
 </p>
 
-
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="middle" width="220">
+        <img src="./assets/cooking.gif" alt="Glitch hoodie coder typing" height="135" />
+      </td>
+      <td align="center" valign="middle" width="240">
+        <img src="./assets/debugging.gif" alt="Stick figure pouring gasoline on PC when code fails" height="135" />
+      </td>
+      <td align="center" valign="middle" width="200">
+        <img src="./assets/it-works.gif" alt="Pink cat vibing" height="128" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><sub><code>01 · cooking</code></sub></td>
+      <td align="center"><sub><code>02 · debugging</code></sub></td>
+      <td align="center"><sub><code>03 · it works</code></sub></td>
+    </tr>
+  </table>
+</div>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/siddharth-jaswal-b4903a2b7" target="_blank">
