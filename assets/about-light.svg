@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 262" width="880" height="262" role="img" aria-label="About Me: Beyond the code, I'm drawn to technology and the way it keeps reshaping our world. Big fan of astrophysics, driven by curiosity, and always trying to leave the day knowing something I didn't yesterday. Off the screen: Cricket (VK all the way), Singing (I try my best), Calisthenics (gotta start somewhere, right?). Also, I'm way better in person — so get to know me :)">
+  <defs>
+    <style>
+      .eyebrow {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 10.5px;
+        font-weight: 600;
+        letter-spacing: 0.16em;
+        fill: #5c6470;
+      }
+      .bio {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+        font-size: 14.5px;
+        font-weight: 400;
+        fill: #24292f;
+      }
+      .signoff {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+        font-size: 13.5px;
+        fill: #5c6470;
+      }
+      .signoff-accent {
+        font-weight: 500;
+        fill: #4f6ef7;
+      }
+      .tile-title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        fill: #111827;
+      }
+      .tile-sub {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+        font-size: 11px;
+        font-weight: 400;
+        fill: #5c6470;
+      }
+      .chip-tag {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 9.5px;
+        font-weight: 500;
+        letter-spacing: 0.06em;
+        fill: #5c6470;
+      }
+    </style>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5e7eb"/>
+      <stop offset="50%" stop-color="#d8dde4"/>
+      <stop offset="100%" stop-color="#e5e7eb"/>
+    </linearGradient>
+
+    <linearGradient id="dividerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e5e9f0" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#e5e9f0" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#e5e9f0" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#e5e9f0" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f6ef7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#4f6ef7" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="ambientGlow" cx="72%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#4f6ef7" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#4f6ef7" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="878" height="260" rx="13"/>
+    </clipPath>
+
+    <!-- Orbit path for astrophysics moon -->
+    <path id="orbitPath" d="M -22,0 A 22,7.5 0 1,1 22,0 A 22,7.5 0 1,1 -22,0"/>
+  </defs>
+
+  <!-- Outer card frame -->
+  <rect x="0.75" y="0.75" width="878.5" height="260.5" rx="14" fill="#ffffff" stroke="url(#borderGrad)" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="260" rx="13" fill="url(#ambientGlow)" clip-path="url(#cardClip)"/>
+
+  <!-- Left zone: Editorial Bio -->
+  <g transform="translate(34, 0)">
+    <!-- Eyebrow label + breathing dot -->
+    <circle cx="3" cy="40" r="2.8" fill="#4f6ef7">
+      <animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <text class="eyebrow" x="14" y="43.5">ABOUT ME</text>
+
+    <!-- Main copy -->
+    <text class="bio" x="0" y="82">Beyond the code, I'm drawn to technology</text>
+    <text class="bio" x="0" y="105">and the way it keeps reshaping our world.</text>
+
+    <text class="bio" x="0" y="140">Driven by curiosity — always trying to leave</text>
+    <text class="bio" x="0" y="163">the day knowing something I didn't yesterday.</text>
+
+    <!-- Accent hairline -->
+    <rect x="0" y="191" width="54" height="1.5" rx="0.75" fill="url(#ruleGrad)"/>
+
+    <!-- Friendly sign-off -->
+    <text class="signoff" x="0" y="222" xml:space="preserve">Way better in person — <tspan class="signoff-accent">so get to know me :)</tspan></text>
+  </g>
+
+  <!-- Vertical separator -->
+  <rect x="464" y="24" width="1" height="214" fill="url(#dividerGrad)"/>
+
+  <!-- Right zone: 2x2 Animated Interest Bento -->
+  <!-- Tile 1: Astrophysics -->
+  <g transform="translate(486, 23)">
+    <rect width="172" height="100" rx="10" fill="#f7f9fc" stroke="#e3e8ef" stroke-width="1"/>
+    <!-- Animated orbiting planet -->
+    <g transform="translate(38, 34)">
+      <!-- Subtle stars -->
+      <circle cx="-22" cy="-14" r="1" fill="#4f6ef7">
+        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="24" cy="-11" r="1.1" fill="#111827">
+        <animate attributeName="opacity" values="0.8;0.2;0.8" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Planet core -->
+      <circle cx="0" cy="0" r="8" fill="#4f6ef7" fill-opacity="0.22" stroke="#4f6ef7" stroke-width="1.3"/>
+      <!-- Tilted orbit ring + moon -->
+      <g transform="rotate(-18)">
+        <ellipse cx="0" cy="0" rx="22" ry="7.5" fill="none" stroke="#4f6ef7" stroke-width="1" stroke-opacity="0.55"/>
+        <circle r="2.7" fill="#111827">
+          <animateMotion dur="5.5s" repeatCount="indefinite">
+            <mpath href="#orbitPath"/>
+          </animateMotion>
+        </circle>
+      </g>
+    </g>
+    <text class="chip-tag" x="156" y="24" text-anchor="end">01</text>
+    <text class="tile-title" x="16" y="69">Astrophysics</text>
+    <text class="tile-sub" x="16" y="86">big fan of the cosmos</text>
+  </g>
+
+  <!-- Tile 2: Cricket -->
+  <g transform="translate(674, 23)">
+    <rect width="172" height="100" rx="10" fill="#f7f9fc" stroke="#e3e8ef" stroke-width="1"/>
+    <!-- Animated cricket ball + subtle seam & arc -->
+    <g transform="translate(38, 34)">
+      <path d="M -24,10 Q -8,-14 0,-2" fill="none" stroke="#4f6ef7" stroke-width="1.1" stroke-dasharray="2.5 3" stroke-opacity="0.65">
+        <animate attributeName="stroke-dashoffset" from="11" to="0" dur="1.8s" repeatCount="indefinite"/>
+      </path>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="8s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="10.5" fill="#cf4a57" fill-opacity="0.9"/>
+        <path d="M -7,-7.8 Q 0,0 7,7.8" fill="none" stroke="#fde8ea" stroke-width="1.1" stroke-dasharray="1.6 1.8"/>
+        <path d="M -4.8,-9.3 Q 2,-1.5 9.2,5.3" fill="none" stroke="#fde8ea" stroke-width="0.9" stroke-opacity="0.7" stroke-dasharray="1.6 1.8"/>
+      </g>
+    </g>
+    <text class="chip-tag" x="156" y="24" text-anchor="end">18</text>
+    <text class="tile-title" x="16" y="69">Cricket</text>
+    <text class="tile-sub" x="16" y="86">VK all the way</text>
+  </g>
+
+  <!-- Tile 3: Singing -->
+  <g transform="translate(486, 139)">
+    <rect width="172" height="100" rx="10" fill="#f7f9fc" stroke="#e3e8ef" stroke-width="1"/>
+    <!-- Animated equalizer bars (centered vertically around y=34) -->
+    <g transform="translate(18, 34)">
+      <rect x="0" y="-4" width="4" height="8" rx="2" fill="#4f6ef7" fill-opacity="0.55">
+        <animate attributeName="height" values="8;20;10;16;8" dur="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="-4;-10;-5;-8;-4" dur="1.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="8" y="-8" width="4" height="16" rx="2" fill="#4f6ef7" fill-opacity="0.8">
+        <animate attributeName="height" values="16;8;24;12;16" dur="1.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="-8;-4;-12;-6;-8" dur="1.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="16" y="-12" width="4" height="24" rx="2" fill="#4f6ef7">
+        <animate attributeName="height" values="24;10;20;28;24" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="-12;-5;-10;-14;-12" dur="1.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="24" y="-6" width="4" height="12" rx="2" fill="#4f6ef7" fill-opacity="0.8">
+        <animate attributeName="height" values="12;22;8;18;12" dur="1.5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="-6;-11;-4;-9;-6" dur="1.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="32" y="-5" width="4" height="10" rx="2" fill="#4f6ef7" fill-opacity="0.55">
+        <animate attributeName="height" values="10;16;6;14;10" dur="1.7s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="-5;-8;-3;-7;-5" dur="1.7s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text class="chip-tag" x="156" y="24" text-anchor="end">03</text>
+    <text class="tile-title" x="16" y="69">Singing</text>
+    <text class="tile-sub" x="16" y="86">I try my best</text>
+  </g>
+
+  <!-- Tile 4: Calisthenics -->
+  <g transform="translate(674, 139)">
+    <rect width="172" height="100" rx="10" fill="#f7f9fc" stroke="#e3e8ef" stroke-width="1"/>
+    <!-- Animated progress ring + upward chevron -->
+    <g transform="translate(32, 34)">
+      <circle cx="0" cy="0" r="13" fill="none" stroke="#dfe5ef" stroke-width="2.5"/>
+      <circle cx="0" cy="0" r="13" fill="none" stroke="#4f6ef7" stroke-width="2.5" stroke-linecap="round"
+              stroke-dasharray="81.68" stroke-dashoffset="58" transform="rotate(-90)">
+        <animate attributeName="stroke-dashoffset" values="62;14;62" dur="4.2s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M -4,2 L 0,-2.5 L 4,2" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <animateTransform attributeName="transform" type="translate" values="0,1;0,-2;0,1" dur="2.1s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <text class="chip-tag" x="156" y="24" text-anchor="end">04</text>
+    <text class="tile-title" x="16" y="69">Calisthenics</text>
+    <text class="tile-sub" x="16" y="86">gotta start somewhere</text>
+  </g>
+</svg>

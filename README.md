@@ -29,14 +29,13 @@
 
 ---
 
-## About Me
-
-Beyond the code, I'm drawn to technology and the way it keeps reshaping our world.  
-Big fan of astrophysics, driven by curiosity, and always trying to leave the day knowing something I didn't yesterday.
-
-Off the screen, you'll find me watching cricket (**VK all the way**), singing here and there (I try my best), and slowly working on getting good at calisthenics — gotta start somewhere, right?
-
-Also, I'm way better in person — so get to know me :)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+    <img alt="About Me: Beyond the code, I'm drawn to technology and the way it keeps reshaping our world. Big fan of astrophysics, driven by curiosity, and always trying to leave the day knowing something I didn't yesterday. Off the screen: Cricket (VK all the way), Singing (I try my best), Calisthenics (gotta start somewhere, right?). Also, I'm way better in person — so get to know me :)" src="./assets/about-light.svg" width="100%" />
+  </picture>
+</p>
 
 ---
 
