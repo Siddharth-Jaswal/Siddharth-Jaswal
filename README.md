@@ -52,30 +52,8 @@ Also, I'm way better in person — so get to know me :)
 
 ---
 
-## 🟩 GitHub Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Siddharth-Jaswal&theme=react-dark&hide_border=true"/>
-</p>
-
----
-
-## 🧠 LeetCode Heatmap
+## LeetCode
 
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/Siddharth_Jaswal?theme=dark&font=Karma&ext=heatmap"/>
-</p>
-
----
-
-## 🚀 Currently Exploring
-- Advanced DSA & Competitive Programming  
-- Machine Learning & Model Training  
-- Scalable Backend Architecture  
-- Generative AI & Modern AI Tooling  
-
----
-
-<p align="center">
-  <i>Build from scratch. Optimize relentlessly. Stay curious.</i> 🚀
 </p>
