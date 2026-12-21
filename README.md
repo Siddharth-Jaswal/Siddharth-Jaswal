@@ -29,12 +29,14 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I love solving algorithmic problems and finding clean, efficient solutions.  
-I enjoy building things from the ground up — working with data, training ML models, and creating professional backend systems with intuitive frontends.
+Beyond the code, I'm drawn to technology and the way it keeps reshaping our world.  
+Big fan of astrophysics, driven by curiosity, and always trying to leave the day knowing something I didn't yesterday.
 
-Outside projects, I spend time grinding LeetCode and staying curious about how new technologies are evolving.
+Off the screen, you'll find me watching cricket (**VK all the way**), singing here and there (I try my best), and slowly working on getting good at calisthenics — gotta start somewhere, right?
+
+Also, I'm way better in person — so get to know me :)
 
 ---
 
